@@ -1,4 +1,4 @@
-﻿-- Define Global Table
+-- Define Global Table
 local Global = getgenv and getgenv() or _G
 local setclipboard = setclipboard or print
 
