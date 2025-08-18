@@ -110,7 +110,7 @@ end
 
 
 DiscordTab:NewButton("Join our Discord", "Click to copy Discord invite link", function()
-    setclipboard("https://discord.gg/D8ejhAK2")
+    setclipboard("https://discord.gg/tc5yxbVF")
     StarterGui:SetCore("SendNotification", {
         Title = "Copied!",
         Text = "Discord invite link copied to clipboard.",
