@@ -125,6 +125,7 @@ ScriptOwnerCreditTab:NewLabel("@Roma_p10")
 ScriptOwnerCreditTab:NewLabel("@MelonScripter")
 ScriptOwnerCreditTab:NewLabel("Progamer_HP")
 ScriptOwnerCreditTab:NewLabel("@Im_Patrick")
+ScriptOwnerCreditTab:NewLabel("@HarlemAniman")
 
 -- Credits
 CreditsTab:NewLabel("Made by Chip")
@@ -146,8 +147,6 @@ local function RunScriptWithReanimation(url)
         loadstring(game:HttpGet(url))()
     end)()
 end 
-
--- ==== Scripts Tab ====
 
 local scripts = {
     {"FE Ender", "https://rawscripts.net/raw/Universal-Script-Fe-Ender-by-MelonScript-15547"},
@@ -194,28 +193,37 @@ local scripts = {
     {"Katanarist Slasher", "https://pastebin.com/raw/D7f15jPf"},
     {"Zenith AK47 Rifle", "https://pastebin.com/raw/vf9Tq1mY"},
     {"Ghost Roamer V2", "https://pastebin.com/raw/Q9ckJCCP"},
-    {" Lightning Cannon ", "https://pastebin.com/raw/x3kmx6Rt"},
-    {" Elio Blasio Rifle Gun", "https://pastebin.com/raw/rU4KH6DW"},
+    {"Lightning Cannon", "https://pastebin.com/raw/x3kmx6Rt"},
+    {"Elio Blasio Rifle Gun", "https://pastebin.com/raw/rU4KH6DW"},
     {"Da Feets Modded", "https://rawscripts.net/raw/Universal-Script-FE-da-Feets-Modded-14288"},
     {"Killbot", "https://rawscripts.net/raw/Universal-Script-FE-Killbot-14290"},
     {"HorizonLC", "https://gist.githubusercontent.com/MelonsStuff/34653df65434cbbbc36b3ec51d03e7a3/raw/8bd9ef0ad4495baa06f435629b562a103eaf2bf8/HorizonLC"},
-    {" EyoZen", "https://pastebin.com/raw/Ldu867iT"},
-    {"Jetstream Sam ", "https://pastebin.com/raw/HH6TiuEJ"},
-    {" Hotline", "https://pastebin.com/raw/YaB2h8BH"},
+    {"EyoZen", "https://pastebin.com/raw/Ldu867iT"},
+    {"Jetstream Sam", "https://pastebin.com/raw/HH6TiuEJ"},
+    {"Hotline", "https://pastebin.com/raw/YaB2h8BH"},
     {"Server Admin", "https://pastebin.com/raw/V5wMsYHQ"},
-    {"Addict V2", "https://pastebin.com/raw/TGvqAaM6"}
+    {"Addict V2", "https://pastebin.com/raw/TGvqAaM6"},
+    {"Ravager Hat", "https://pastebin.com/raw/txrzvPBF"},
+    {"Television Hat", "https://pastebin.com/raw/AxvrUBEb"},
+    {"Snake Hat", "https://pastebin.com/raw/Bht9rEC3"},
+    {"Zen Eye Hat", "https://pastebin.com/raw/epW0vd6u"},
+    {"Minion Hat", "https://pastebin.com/raw/mKVmQLV5"},
+    {"Monsterous Hat", "https://pastebin.com/raw/Q8ed5xVS"},
+    {"Billy Hat", "https://pastebin.com/raw/2uNvHQ6S"},
+    {"Among Us Hat", "https://pastebin.com/raw/S1gfB2xT"},
+    {"Achromatic Hat", "https://gist.githubusercontent.com/MelonsStuff/1e606bc885a3c12fd50bc8f29ae6ac49/raw/Achromatic.lua"},
+    {"FE Cream Banisher", "https://gist.githubusercontent.com/axelinharlem182/b4afa2a43c0683812d0cea36012c8d07/raw/c9d6cde46ef612972c63057c55258f04ab1bc182/Banisher-Script"},
+    {"FE Corruption Blade", "https://pastebin.com/raw/TB7xZ2cH"},
+    {"FE Debeo Royal Sword", "https://pastebin.com/raw/gnM0fnCe"},
+    {"Madslayer Fixed", "https://gist.githubusercontent.com/axelinharlem182/02631c5d4615e970dcf8f12cd19030da/raw/91a0d4180a9d4d860aba7050c69b5bb118a365f5"}
 }
 
+ 
 for _, s in ipairs(scripts) do
     ScriptsTab:NewButton(s[1], "", function()
         loadstring(game:HttpGet(s[2]))()
     end)
 end
-
-
-
-
-
 
 ScriptsTab:NewButton("FE Gale Fighter", "", function()
     loadstring(game:HttpGet("https://pastebin.com/raw/pJdWbivL"))()
@@ -622,4 +630,3 @@ end)
 -- Finish Setup
 print("Pendulum Hub V10 loaded!")
    
-
